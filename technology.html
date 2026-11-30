@@ -1,0 +1,401 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Watch Technology — Alberto Watch Company</title>
+    <meta
+      name="description"
+      content="Explore Automatic Movement, Quartz Movement, Citizen Eco-Drive Technology, and Smart Watch engineering at Alberto Watch Company."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="assets/css/style.css" />
+    <link rel="stylesheet" href="assets/css/responsive.css" />
+    <link rel="stylesheet" href="assets/css/animations.css" />
+  </head>
+  <body>
+    <header class="awc-header">
+      <nav class="navbar navbar-expand-xl awc-navbar" aria-label="Primary navigation">
+        <div class="container">
+          <a class="awc-brand" href="index.html">
+            <img
+              src="assets/images/logo/alberto-monogram.svg"
+              alt="Alberto Watch Company Logo"
+              class="awc-brand-mark"
+            />
+            <span class="awc-brand-text-full">ALBERTO WATCH COMPANY</span>
+          </a>
+
+          <div class="d-flex align-items-center gap-2 order-xl-3 ms-auto ms-xl-3">
+            <div
+              class="awc-visitor-counter"
+              title="Browser-based demonstration visitor counter stored in localStorage"
+            >
+              <span>Visits</span>
+              <span id="visitorCountValue" class="awc-visitor-count-value">0001</span>
+            </div>
+            <button
+              class="navbar-toggler"
+              type="button"
+              data-bs-toggle="collapse"
+              data-bs-target="#awcMainNavbar"
+              aria-controls="awcMainNavbar"
+              aria-expanded="false"
+              aria-label="Toggle navigation menu"
+            >
+              <span class="navbar-toggler-icon"></span>
+            </button>
+          </div>
+
+          <div class="collapse navbar-collapse order-xl-2" id="awcMainNavbar">
+            <ul class="navbar-nav mx-auto align-items-xl-center awc-nav-list">
+              <li class="nav-item">
+                <a class="nav-link awc-nav-link" data-page="index.html" href="index.html">Home</a>
+              </li>
+              <li class="nav-item dropdown">
+                <a
+                  class="nav-link awc-nav-link dropdown-toggle"
+                  data-page="products.html"
+                  href="products.html"
+                  role="button"
+                  data-bs-toggle="dropdown"
+                  aria-expanded="false"
+                >
+                  Products
+                </a>
+                <ul class="dropdown-menu awc-dropdown-menu">
+                  <li>
+                    <a class="dropdown-item awc-dropdown-item" href="products.html"
+                      >All Timepieces</a
+                    >
+                  </li>
+                  <li>
+                    <a class="dropdown-item awc-dropdown-item" href="products.html?category=luxury"
+                      >Luxury Watches</a
+                    >
+                  </li>
+                  <li>
+                    <a class="dropdown-item awc-dropdown-item" href="products.html?category=vintage"
+                      >Vintage Watches</a
+                    >
+                  </li>
+                  <li>
+                    <a class="dropdown-item awc-dropdown-item" href="products.html?category=smart"
+                      >Smart Watches</a
+                    >
+                  </li>
+                  <li><hr class="dropdown-divider my-1" /></li>
+                  <li>
+                    <a class="dropdown-item awc-dropdown-item" href="products.html#price-list"
+                      >Complete Price List</a
+                    >
+                  </li>
+                </ul>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link awc-nav-link" data-page="technology.html" href="technology.html"
+                  >Technology</a
+                >
+              </li>
+              <li class="nav-item">
+                <a
+                  class="nav-link awc-nav-link"
+                  data-page="store-locator.html"
+                  href="store-locator.html"
+                  >Store Locator</a
+                >
+              </li>
+              <li class="nav-item">
+                <a class="nav-link awc-nav-link" data-page="support.html" href="support.html"
+                  >Support</a
+                >
+              </li>
+              <li class="nav-item">
+                <a class="nav-link awc-nav-link" data-page="gallery.html" href="gallery.html"
+                  >Gallery</a
+                >
+              </li>
+              <li class="nav-item">
+                <a class="nav-link awc-nav-link" data-page="about.html" href="about.html"
+                  >About Us</a
+                >
+              </li>
+              <li class="nav-item">
+                <a class="nav-link awc-nav-link" data-page="contact.html" href="contact.html"
+                  >Contact Us</a
+                >
+              </li>
+            </ul>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <main>
+      <section class="awc-page-banner-dark">
+        <div class="container">
+          <span class="awc-kicker">Horological Engineering</span>
+          <h1 class="awc-page-title text-white">Watchmaking Technology</h1>
+          <p class="awc-page-subtitle">
+            From pure mechanical gear trains driven by human motion to light-powered solar cells
+            and monochrome titanium smart architectures.
+          </p>
+        </div>
+      </section>
+
+      <!-- 01. Automatic Movement -->
+      <section class="awc-section">
+        <div class="container">
+          <div class="row g-5 align-items-center awc-fade-in">
+            <div class="col-lg-6">
+              <div class="border overflow-hidden">
+                <img
+                  src="assets/images/banners/movement-macro.jpg"
+                  alt="Automatic mechanical watch movement gear train and balance wheel"
+                  class="w-100"
+                  style="aspect-ratio: 4 / 3; object-fit: cover"
+                  data-fallback-label="Automatic Movement"
+                />
+              </div>
+            </div>
+            <div class="col-lg-6">
+              <span class="awc-kicker">01. Mechanical Self-Winding</span>
+              <h2 class="awc-section-heading">Automatic Movement</h2>
+              <p class="awc-section-copy mb-3">
+                An automatic mechanical watch requires no battery. A precision-weighted oscillating
+                rotor pivots naturally with the motion of your wrist, winding the mainspring inside
+                its barrel and transmitting stored torque through the gear train to the escapement.
+              </p>
+              <ul class="list-unstyled small text-secondary border-top pt-3 mb-4">
+                <li class="mb-2">• Continuous sweeping seconds hand (typically 28,800 vph)</li>
+                <li class="mb-2">• Power reserve ranging from 42 to 70 hours off the wrist</li>
+                <li>• Serviceable heirloom longevity across generations</li>
+              </ul>
+              <a href="products.html?category=luxury" class="btn-awc-outline"
+                >Browse Automatic Watches</a
+              >
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 02. Quartz Movement -->
+      <section class="awc-section awc-section-surface">
+        <div class="container">
+          <div class="row g-5 align-items-center flex-lg-row-reverse awc-fade-in">
+            <div class="col-lg-6">
+              <div class="border bg-white overflow-hidden">
+                <img
+                  src="assets/images/watches/michael-kors-chronograph.jpg"
+                  alt="High-precision quartz chronograph watch"
+                  class="w-100"
+                  style="aspect-ratio: 4 / 3; object-fit: cover"
+                  data-fallback-label="Quartz Movement"
+                />
+              </div>
+            </div>
+            <div class="col-lg-6">
+              <span class="awc-kicker">02. Electronic Crystal Regulation</span>
+              <h2 class="awc-section-heading">Quartz Movement</h2>
+              <p class="awc-section-copy mb-3">
+                Quartz calibres apply a microscopic electric current from a compact silver-oxide
+                cell to a tuning-fork-shaped synthetic quartz crystal, causing it to vibrate at an
+                exact 32,768 times per second (or 262 kHz in high-frequency variants).
+              </p>
+              <ul class="list-unstyled small text-secondary border-top pt-3 mb-4">
+                <li class="mb-2">• Exceptional daily accuracy within fractions of a second</li>
+                <li class="mb-2">• Slimmer case silhouettes with superior shock resistance</li>
+                <li>• Minimal day-to-day maintenance and crisp chronograph actuation</li>
+              </ul>
+              <a href="products.html?brand=Michael%20Kors" class="btn-awc-outline"
+                >Browse Quartz Models</a
+              >
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 03. Citizen Eco-Drive Technology -->
+      <section class="awc-section">
+        <div class="container">
+          <div class="row g-5 align-items-center awc-fade-in">
+            <div class="col-lg-6">
+              <div class="border overflow-hidden">
+                <img
+                  src="assets/images/watches/citizen-ecodrive.jpg"
+                  alt="Citizen Eco-Drive solar titanium wristwatch"
+                  class="w-100"
+                  style="aspect-ratio: 4 / 3; object-fit: cover"
+                  data-fallback-label="Citizen Eco-Drive Technology"
+                />
+              </div>
+            </div>
+            <div class="col-lg-6">
+              <span class="awc-kicker">03. Photovoltaic Horology</span>
+              <h2 class="awc-section-heading">Citizen Eco-Drive Technology</h2>
+              <p class="awc-section-copy mb-3">
+                Citizen Eco-Drive converts any natural sunlight or indoor ambient light passing
+                through the translucent dial into electrical energy, storing it in a permanently
+                rechargeable lithium-ion titanium cell—eliminating disposable battery replacements.
+              </p>
+              <ul class="list-unstyled small text-secondary border-top pt-3 mb-4">
+                <li class="mb-2">• Charges from both direct sunlight and soft indoor lighting</li>
+                <li class="mb-2">• Up to 6 months of running reserve in complete darkness</li>
+                <li>• Eco-conscious engineering sealed in water-resistant Super Titanium</li>
+              </ul>
+              <a href="products.html?brand=Citizen%20Eco-Drive" class="btn-awc-outline"
+                >Explore Eco-Drive Watches</a
+              >
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 04. Smart Watch Technology -->
+      <section class="awc-section awc-section-surface">
+        <div class="container">
+          <div class="row g-5 align-items-center flex-lg-row-reverse awc-fade-in">
+            <div class="col-lg-6">
+              <div class="border bg-white overflow-hidden">
+                <img
+                  src="assets/images/watches/alberto-smart.jpg"
+                  alt="Monochrome titanium luxury smartwatch"
+                  class="w-100"
+                  style="aspect-ratio: 4 / 3; object-fit: cover"
+                  data-fallback-label="Smart Watch Technology"
+                />
+              </div>
+            </div>
+            <div class="col-lg-6">
+              <span class="awc-kicker">04. Connected Titanium Instruments</span>
+              <h2 class="awc-section-heading">Smart Watch Technology</h2>
+              <p class="awc-section-copy mb-3">
+                Modern smart timepieces at Alberto Watch Company preserve classical watchmaking
+                proportions—crafted in DLC titanium and sapphire crystal—while integrating dual-band
+                GPS, biometric heart-rate sensors, encrypted alerts, and hybrid mechanical hands.
+              </p>
+              <ul class="list-unstyled small text-secondary border-top pt-3 mb-4">
+                <li class="mb-2">• High-contrast monochrome OLED and hybrid e-ink displays</li>
+                <li class="mb-2">• Multi-day connected autonomy with magnetic rapid charging</li>
+                <li>• Seamless iOS and Android synchronization without bulky plastic shells</li>
+              </ul>
+              <a href="products.html?category=smart" class="btn-awc-outline"
+                >Explore Smart Watches</a
+              >
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Comparison Table -->
+      <section class="awc-section">
+        <div class="container">
+          <div class="mb-4">
+            <span class="awc-kicker">At A Glance</span>
+            <h2 class="awc-section-heading">Movement Comparison</h2>
+          </div>
+          <div class="table-responsive border p-3 p-md-4 bg-white">
+            <table class="awc-table">
+              <thead>
+                <tr>
+                  <th>Technology</th>
+                  <th>Power Source</th>
+                  <th>Typical Accuracy</th>
+                  <th>Service Interval</th>
+                  <th>Ideal Collector</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td class="fw-medium">Automatic Movement</td>
+                  <td>Wrist Motion / Mainspring</td>
+                  <td class="tabular-nums">-4 / +6 sec per day</td>
+                  <td>Every 5–7 Years</td>
+                  <td>Mechanical &amp; Heritage Enthusiasts</td>
+                </tr>
+                <tr>
+                  <td class="fw-medium">Quartz Movement</td>
+                  <td>Silver-Oxide Cell</td>
+                  <td class="tabular-nums">±15 sec per month</td>
+                  <td>Battery 2–4 Years</td>
+                  <td>Daily Dress &amp; Chronograph Wearers</td>
+                </tr>
+                <tr>
+                  <td class="fw-medium">Citizen Eco-Drive</td>
+                  <td>Natural &amp; Artificial Light</td>
+                  <td class="tabular-nums">±15 sec per month</td>
+                  <td>No Regular Cell Swap</td>
+                  <td>Zero-Maintenance Travel &amp; Sport</td>
+                </tr>
+                <tr>
+                  <td class="fw-medium">Smart Watch Tech</td>
+                  <td>Rechargeable Li-Ion</td>
+                  <td>Network / GPS Synced</td>
+                  <td>Firmware &amp; Seal Check</td>
+                  <td>Connected Wellness &amp; Mobility</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="awc-footer">
+      <div class="container">
+        <div class="row g-4">
+          <div class="col-lg-4">
+            <div class="font-serif fs-4 text-white mb-3" style="letter-spacing: 0.1em">
+              ALBERTO WATCH COMPANY
+            </div>
+            <p class="small text-white-50 mb-3" style="max-width: 38ch">
+              Full-service luxury, vintage, and smart timepiece retailer offering certified
+              mechanical repair and appraisal services.
+            </p>
+          </div>
+          <div class="col-6 col-lg-2">
+            <div class="awc-footer-heading">Collections</div>
+            <a href="products.html?category=luxury" class="awc-footer-link">Luxury Watches</a>
+            <a href="products.html?category=vintage" class="awc-footer-link">Vintage Watches</a>
+            <a href="products.html?category=smart" class="awc-footer-link">Smart Watches</a>
+            <a href="products.html#price-list" class="awc-footer-link">Price List (PKR)</a>
+          </div>
+          <div class="col-6 col-lg-3">
+            <div class="awc-footer-heading">Services &amp; Maison</div>
+            <a href="technology.html" class="awc-footer-link">Watch Technology</a>
+            <a href="support.html" class="awc-footer-link">Repair &amp; Appraisal</a>
+            <a href="gallery.html" class="awc-footer-link">Gallery</a>
+            <a href="about.html" class="awc-footer-link">About Us</a>
+          </div>
+          <div class="col-lg-3">
+            <div class="awc-footer-heading">Boutiques &amp; Directory</div>
+            <a href="store-locator.html" class="awc-footer-link">Store Locator</a>
+            <a href="contact.html" class="awc-footer-link">Contact Us</a>
+            <a href="sitemap.html" class="awc-footer-link">Sitemap</a>
+            <div class="small text-white-50 mt-2">concierge@albertowatch.example (Sample)</div>
+          </div>
+        </div>
+        <div class="awc-footer-bottom d-flex flex-column flex-md-row justify-content-between gap-2">
+          <span>&copy; 2026 Alberto Watch Company. All rights reserved.</span>
+          <span>Aptech eProject Demonstration · Monochrome Luxury Edition</span>
+        </div>
+      </div>
+    </footer>
+
+    <div class="awc-ticker-bar" aria-label="Live date, time, and location ticker">
+      <div id="awcTickerTrack" class="awc-ticker-track"></div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="assets/js/main.js"></script>
+  </body>
+</html>

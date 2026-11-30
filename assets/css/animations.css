@@ -1,0 +1,68 @@
+/* ==========================================================================
+   ALBERTO WATCH COMPANY — SUBTLE MOTION & TRANSITIONS
+   Compositor-only transforms and opacity with reduced-motion compliance
+   ========================================================================== */
+
+@keyframes awc-marquee {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+@keyframes awc-fade-up {
+  from {
+    opacity: 0;
+    transform: translateY(14px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.awc-fade-in {
+  opacity: 0;
+  transform: translateY(14px);
+  transition: opacity 520ms cubic-bezier(0.16, 1, 0.3, 1), transform 520ms cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.awc-fade-in.is-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.awc-hero-animate {
+  animation: awc-fade-up 650ms cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+.awc-modal-content {
+  animation: awc-fade-up 240ms cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  .awc-fade-in,
+  .awc-hero-animate,
+  .awc-modal-content {
+    opacity: 1;
+    transform: none;
+    animation: none;
+    transition: none;
+  }
+
+  .awc-ticker-track {
+    animation: none;
+  }
+
+  .awc-product-thumb img,
+  .awc-category-img img,
+  .awc-gallery-item img {
+    transition: none;
+  }
+}

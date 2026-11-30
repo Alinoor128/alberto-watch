@@ -1,0 +1,309 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>About Us — Alberto Watch Company</title>
+    <meta
+      name="description"
+      content="Alberto Watch Company is a full-service watch retail, repair, and appraisal business specializing in luxury, vintage, and smart timepieces."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="assets/css/style.css" />
+    <link rel="stylesheet" href="assets/css/responsive.css" />
+    <link rel="stylesheet" href="assets/css/animations.css" />
+  </head>
+  <body>
+    <header class="awc-header">
+      <nav class="navbar navbar-expand-xl awc-navbar" aria-label="Primary navigation">
+        <div class="container">
+          <a class="awc-brand" href="index.html">
+            <img
+              src="assets/images/logo/alberto-monogram.svg"
+              alt="Alberto Watch Company Logo"
+              class="awc-brand-mark"
+            />
+            <span class="awc-brand-text-full">ALBERTO WATCH COMPANY</span>
+          </a>
+
+          <div class="d-flex align-items-center gap-2 order-xl-3 ms-auto ms-xl-3">
+            <div
+              class="awc-visitor-counter"
+              title="Browser-based demonstration visitor counter stored in localStorage"
+            >
+              <span>Visits</span>
+              <span id="visitorCountValue" class="awc-visitor-count-value">0001</span>
+            </div>
+            <button
+              class="navbar-toggler"
+              type="button"
+              data-bs-toggle="collapse"
+              data-bs-target="#awcMainNavbar"
+              aria-controls="awcMainNavbar"
+              aria-expanded="false"
+              aria-label="Toggle navigation menu"
+            >
+              <span class="navbar-toggler-icon"></span>
+            </button>
+          </div>
+
+          <div class="collapse navbar-collapse order-xl-2" id="awcMainNavbar">
+            <ul class="navbar-nav mx-auto align-items-xl-center awc-nav-list">
+              <li class="nav-item">
+                <a class="nav-link awc-nav-link" data-page="index.html" href="index.html">Home</a>
+              </li>
+              <li class="nav-item dropdown">
+                <a
+                  class="nav-link awc-nav-link dropdown-toggle"
+                  data-page="products.html"
+                  href="products.html"
+                  role="button"
+                  data-bs-toggle="dropdown"
+                  aria-expanded="false"
+                >
+                  Products
+                </a>
+                <ul class="dropdown-menu awc-dropdown-menu">
+                  <li>
+                    <a class="dropdown-item awc-dropdown-item" href="products.html"
+                      >All Timepieces</a
+                    >
+                  </li>
+                  <li>
+                    <a class="dropdown-item awc-dropdown-item" href="products.html?category=luxury"
+                      >Luxury Watches</a
+                    >
+                  </li>
+                  <li>
+                    <a class="dropdown-item awc-dropdown-item" href="products.html?category=vintage"
+                      >Vintage Watches</a
+                    >
+                  </li>
+                  <li>
+                    <a class="dropdown-item awc-dropdown-item" href="products.html?category=smart"
+                      >Smart Watches</a
+                    >
+                  </li>
+                  <li><hr class="dropdown-divider my-1" /></li>
+                  <li>
+                    <a class="dropdown-item awc-dropdown-item" href="products.html#price-list"
+                      >Complete Price List</a
+                    >
+                  </li>
+                </ul>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link awc-nav-link" data-page="technology.html" href="technology.html"
+                  >Technology</a
+                >
+              </li>
+              <li class="nav-item">
+                <a
+                  class="nav-link awc-nav-link"
+                  data-page="store-locator.html"
+                  href="store-locator.html"
+                  >Store Locator</a
+                >
+              </li>
+              <li class="nav-item">
+                <a class="nav-link awc-nav-link" data-page="support.html" href="support.html"
+                  >Support</a
+                >
+              </li>
+              <li class="nav-item">
+                <a class="nav-link awc-nav-link" data-page="gallery.html" href="gallery.html"
+                  >Gallery</a
+                >
+              </li>
+              <li class="nav-item">
+                <a class="nav-link awc-nav-link" data-page="about.html" href="about.html"
+                  >About Us</a
+                >
+              </li>
+              <li class="nav-item">
+                <a class="nav-link awc-nav-link" data-page="contact.html" href="contact.html"
+                  >Contact Us</a
+                >
+              </li>
+            </ul>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <main>
+      <section class="awc-page-banner-dark">
+        <div class="container">
+          <span class="awc-kicker">The Company</span>
+          <h1 class="awc-page-title text-white">About Alberto Watch Company</h1>
+          <p class="awc-page-subtitle">
+            A full-service watch retail, repair, and appraisal business dedicated to horological
+            integrity and attentive client service.
+          </p>
+        </div>
+      </section>
+
+      <!-- Editorial Introduction -->
+      <section class="awc-section">
+        <div class="container">
+          <div class="row g-5 align-items-center">
+            <div class="col-lg-6 awc-fade-in">
+              <span class="awc-kicker">Our Practice</span>
+              <h2 class="awc-section-heading">Curated Timekeeping &amp; Complete Watch Care</h2>
+              <p class="awc-section-copy mb-3">
+                Alberto Watch Company serves collectors, first-time buyers, and everyday enthusiasts
+                as a full-service watch retail, repair, and appraisal enterprise.
+              </p>
+              <p class="awc-section-copy mb-4">
+                Rather than separating retail from technical stewardship, we pair our curated
+                showroom selection with an in-house watchmaking atelier—ensuring every watch we
+                sell or evaluate is backed by technical expertise and first-class customer service.
+              </p>
+              <a href="products.html" class="btn-awc-primary">Explore Our Collections</a>
+            </div>
+            <div class="col-lg-6 awc-fade-in">
+              <div class="border overflow-hidden">
+                <img
+                  src="assets/images/gallery/watchmaker-atelier.jpg"
+                  alt="Watchmaker servicing a mechanical timepiece at Alberto Watch Company"
+                  class="w-100"
+                  style="aspect-ratio: 4 / 3; object-fit: cover"
+                  data-fallback-label="Alberto Watch Atelier"
+                />
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Six Core Pillars Mentioned in SRS -->
+      <section class="awc-section awc-section-surface">
+        <div class="container">
+          <div class="mb-5">
+            <span class="awc-kicker">What We Offer</span>
+            <h2 class="awc-section-heading">Pillars of Service</h2>
+          </div>
+          <div class="row g-4">
+            <div class="col-md-6 col-lg-4">
+              <div class="border bg-white p-4 h-100 awc-hover-card">
+                <span class="awc-kicker">01. Retail</span>
+                <h3 class="h4 mb-2">Luxury Timepieces</h3>
+                <p class="small text-secondary mb-0">
+                  Authorized-standard curation of flagship mechanical and chronograph timepieces from
+                  Rolex, Alberto Collection, Citizen Eco-Drive, Bulova, and Michael Kors.
+                </p>
+              </div>
+            </div>
+            <div class="col-md-6 col-lg-4">
+              <div class="border bg-white p-4 h-100 awc-hover-card">
+                <span class="awc-kicker">02. Heritage</span>
+                <h3 class="h4 mb-2">Vintage Collections</h3>
+                <p class="small text-secondary mb-0">
+                  Carefully inspected heritage references and classic mid-century designs verified for
+                  dial originality and mechanical timing stability.
+                </p>
+              </div>
+            </div>
+            <div class="col-md-6 col-lg-4">
+              <div class="border bg-white p-4 h-100 awc-hover-card">
+                <span class="awc-kicker">03. Innovation</span>
+                <h3 class="h4 mb-2">Smart Watches</h3>
+                <p class="small text-secondary mb-0">
+                  Contemporary connected instruments uniting sapphire displays, titanium cases, and
+                  monochrome dial restraint.
+                </p>
+              </div>
+            </div>
+            <div class="col-md-6 col-lg-4">
+              <div class="border bg-white p-4 h-100 awc-hover-card">
+                <span class="awc-kicker">04. Workshop</span>
+                <h3 class="h4 mb-2">Professional Watch Repair</h3>
+                <p class="small text-secondary mb-0">
+                  Complete movement overhauls, seal replacements, crystal fitting, ultrasonic
+                  cleaning, and quartz or Eco-Drive servicing.
+                </p>
+              </div>
+            </div>
+            <div class="col-md-6 col-lg-4">
+              <div class="border bg-white p-4 h-100 awc-hover-card">
+                <span class="awc-kicker">05. Valuation</span>
+                <h3 class="h4 mb-2">Appraisal Services</h3>
+                <p class="small text-secondary mb-0">
+                  Detailed authenticity inspections and written valuation assessments for personal
+                  collections, estates, and insurance records.
+                </p>
+              </div>
+            </div>
+            <div class="col-md-6 col-lg-4">
+              <div class="border bg-white p-4 h-100 awc-hover-card">
+                <span class="awc-kicker">06. Hospitality</span>
+                <h3 class="h4 mb-2">First-Class Customer Service</h3>
+                <p class="small text-secondary mb-0">
+                  Clear pricing guidance, unhurried boutique consultations, and transparent after-sales
+                  support from selection through long-term ownership.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="awc-footer">
+      <div class="container">
+        <div class="row g-4">
+          <div class="col-lg-4">
+            <div class="font-serif fs-4 text-white mb-3" style="letter-spacing: 0.1em">
+              ALBERTO WATCH COMPANY
+            </div>
+            <p class="small text-white-50 mb-3" style="max-width: 38ch">
+              Full-service luxury, vintage, and smart timepiece retailer offering certified
+              mechanical repair and appraisal services.
+            </p>
+          </div>
+          <div class="col-6 col-lg-2">
+            <div class="awc-footer-heading">Collections</div>
+            <a href="products.html?category=luxury" class="awc-footer-link">Luxury Watches</a>
+            <a href="products.html?category=vintage" class="awc-footer-link">Vintage Watches</a>
+            <a href="products.html?category=smart" class="awc-footer-link">Smart Watches</a>
+            <a href="products.html#price-list" class="awc-footer-link">Price List (PKR)</a>
+          </div>
+          <div class="col-6 col-lg-3">
+            <div class="awc-footer-heading">Services &amp; Maison</div>
+            <a href="technology.html" class="awc-footer-link">Watch Technology</a>
+            <a href="support.html" class="awc-footer-link">Repair &amp; Appraisal</a>
+            <a href="gallery.html" class="awc-footer-link">Gallery</a>
+            <a href="about.html" class="awc-footer-link">About Us</a>
+          </div>
+          <div class="col-lg-3">
+            <div class="awc-footer-heading">Boutiques &amp; Directory</div>
+            <a href="store-locator.html" class="awc-footer-link">Store Locator</a>
+            <a href="contact.html" class="awc-footer-link">Contact Us</a>
+            <a href="sitemap.html" class="awc-footer-link">Sitemap</a>
+            <div class="small text-white-50 mt-2">concierge@albertowatch.example (Sample)</div>
+          </div>
+        </div>
+        <div class="awc-footer-bottom d-flex flex-column flex-md-row justify-content-between gap-2">
+          <span>&copy; 2026 Alberto Watch Company. All rights reserved.</span>
+          <span>Aptech eProject Demonstration · Monochrome Luxury Edition</span>
+        </div>
+      </div>
+    </footer>
+
+    <div class="awc-ticker-bar" aria-label="Live date, time, and location ticker">
+      <div id="awcTickerTrack" class="awc-ticker-track"></div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="assets/js/main.js"></script>
+  </body>
+</html>

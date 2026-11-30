@@ -1,0 +1,645 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Alberto Watch Company — Time Is The Finest Luxury</title>
+    <meta
+      name="description"
+      content="Official storefront, catalog, horology technology, appraisal, and atelier services for Alberto Watch Company."
+    />
+    <meta property="og:title" content="Alberto Watch Company" />
+    <meta
+      property="og:description"
+      content="Official storefront, catalog, horology technology, appraisal, and atelier services for Alberto Watch Company."
+    />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="assets/css/style.css" />
+    <link rel="stylesheet" href="assets/css/responsive.css" />
+    <link rel="stylesheet" href="assets/css/animations.css" />
+  </head>
+  <body>
+    <!-- Sticky Header with Logo, Navigation & Browser Visitor Counter -->
+    <header class="awc-header">
+      <nav class="navbar navbar-expand-xl awc-navbar" aria-label="Primary navigation">
+        <div class="container">
+          <a class="awc-brand" href="index.html">
+            <img
+              src="assets/images/logo/alberto-monogram.svg"
+              alt="Alberto Watch Company Logo"
+              class="awc-brand-mark"
+            />
+            <span class="awc-brand-text-full">ALBERTO WATCH COMPANY</span>
+          </a>
+
+          <div class="d-flex align-items-center gap-2 order-xl-3 ms-auto ms-xl-3">
+            <div
+              class="awc-visitor-counter"
+              title="Browser-based demonstration visitor counter stored in localStorage"
+            >
+              <span>Visits</span>
+              <span id="visitorCountValue" class="awc-visitor-count-value">0001</span>
+            </div>
+            <button
+              class="navbar-toggler"
+              type="button"
+              data-bs-toggle="collapse"
+              data-bs-target="#awcMainNavbar"
+              aria-controls="awcMainNavbar"
+              aria-expanded="false"
+              aria-label="Toggle navigation menu"
+            >
+              <span class="navbar-toggler-icon"></span>
+            </button>
+          </div>
+
+          <div class="collapse navbar-collapse order-xl-2" id="awcMainNavbar">
+            <ul class="navbar-nav mx-auto align-items-xl-center awc-nav-list">
+              <li class="nav-item">
+                <a class="nav-link awc-nav-link" data-page="index.html" href="index.html">Home</a>
+              </li>
+              <li class="nav-item dropdown">
+                <a
+                  class="nav-link awc-nav-link dropdown-toggle"
+                  data-page="products.html"
+                  href="products.html"
+                  role="button"
+                  data-bs-toggle="dropdown"
+                  aria-expanded="false"
+                >
+                  Products
+                </a>
+                <ul class="dropdown-menu awc-dropdown-menu">
+                  <li>
+                    <a class="dropdown-item awc-dropdown-item" href="products.html"
+                      >All Timepieces</a
+                    >
+                  </li>
+                  <li>
+                    <a class="dropdown-item awc-dropdown-item" href="products.html?category=luxury"
+                      >Luxury Watches</a
+                    >
+                  </li>
+                  <li>
+                    <a class="dropdown-item awc-dropdown-item" href="products.html?category=vintage"
+                      >Vintage Watches</a
+                    >
+                  </li>
+                  <li>
+                    <a class="dropdown-item awc-dropdown-item" href="products.html?category=smart"
+                      >Smart Watches</a
+                    >
+                  </li>
+                  <li><hr class="dropdown-divider my-1" /></li>
+                  <li>
+                    <a class="dropdown-item awc-dropdown-item" href="products.html#price-list"
+                      >Complete Price List</a
+                    >
+                  </li>
+                </ul>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link awc-nav-link" data-page="technology.html" href="technology.html"
+                  >Technology</a
+                >
+              </li>
+              <li class="nav-item">
+                <a
+                  class="nav-link awc-nav-link"
+                  data-page="store-locator.html"
+                  href="store-locator.html"
+                  >Store Locator</a
+                >
+              </li>
+              <li class="nav-item">
+                <a class="nav-link awc-nav-link" data-page="support.html" href="support.html"
+                  >Support</a
+                >
+              </li>
+              <li class="nav-item">
+                <a class="nav-link awc-nav-link" data-page="gallery.html" href="gallery.html"
+                  >Gallery</a
+                >
+              </li>
+              <li class="nav-item">
+                <a class="nav-link awc-nav-link" data-page="about.html" href="about.html"
+                  >About Us</a
+                >
+              </li>
+              <li class="nav-item">
+                <a class="nav-link awc-nav-link" data-page="contact.html" href="contact.html"
+                  >Contact Us</a
+                >
+              </li>
+            </ul>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <main>
+      <!-- 1. Hero Slider (Bootstrap 5 Monochrome Luxury Editorial Carousel — No Arrow Controls) -->
+      <section class="awc-hero bg-dark-awc" aria-label="Featured Watch Collections Slider">
+        <div
+          id="awcHeroCarousel"
+          class="carousel slide carousel-fade"
+          data-bs-ride="carousel"
+          data-bs-interval="5500"
+          data-bs-pause="hover"
+          data-bs-touch="true"
+        >
+          <div class="carousel-inner">
+            <!-- Slide 1: Flagship Luxury -->
+            <div class="carousel-item active">
+              <div class="container-fluid px-0">
+                <div class="row g-0 align-items-stretch awc-hero-grid">
+                  <div class="col-lg-6 order-2 order-lg-1 d-flex align-items-center">
+                    <div class="container px-4 px-lg-5 awc-hero-content awc-hero-animate">
+                      <span class="awc-kicker">01 / Alberto Watch Company · Fine Horology</span>
+                      <h1 class="awc-hero-title">Time Is The Finest Luxury.</h1>
+                      <p class="awc-hero-lead">
+                        Alberto Watch Company curates mechanical luxury timepieces, authenticated
+                        vintage collections, and precision titanium smart watches—supported by
+                        certified in-house watch repair and formal appraisal services.
+                      </p>
+                      <div class="d-flex flex-wrap gap-3 awc-hero-actions">
+                        <a href="products.html" class="btn-awc-light">Shop Collection</a>
+                        <a href="technology.html" class="btn-awc-light-outline">Explore Movements</a>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="col-lg-6 order-1 order-lg-2">
+                    <div class="awc-hero-media">
+                      <img
+                        src="assets/images/banners/hero-watch.jpg"
+                        alt="Swiss mechanical black dial stainless steel wristwatch on basalt stone"
+                        data-fallback-label="Alberto Watch Company Hero Timepiece"
+                      />
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Slide 2: Vintage Archive -->
+            <div class="carousel-item">
+              <div class="container-fluid px-0">
+                <div class="row g-0 align-items-stretch awc-hero-grid">
+                  <div class="col-lg-6 order-2 order-lg-1 d-flex align-items-center">
+                    <div class="container px-4 px-lg-5 awc-hero-content">
+                      <span class="awc-kicker">02 / Curated Vintage Archive</span>
+                      <h2 class="awc-hero-title">Timeless Heritage Silhouettes.</h2>
+                      <p class="awc-hero-lead">
+                        Authenticated mid-century dress references, Roman numeral ivory dials, and
+                        collector chronographs inspected and regulated by our master watchmakers.
+                      </p>
+                      <div class="d-flex flex-wrap gap-3 awc-hero-actions">
+                        <a href="products.html?category=vintage" class="btn-awc-light"
+                          >Explore Vintage</a
+                        >
+                        <a href="support.html" class="btn-awc-light-outline">Appraisal Services</a>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="col-lg-6 order-1 order-lg-2">
+                    <div class="awc-hero-media">
+                      <img
+                        src="assets/images/watches/vintage-tank.jpg"
+                        alt="Vintage rectangular mechanical dress watch with Roman numerals"
+                        data-fallback-label="Vintage Heritage Collection"
+                      />
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Slide 3: Smart Watches -->
+            <div class="carousel-item">
+              <div class="container-fluid px-0">
+                <div class="row g-0 align-items-stretch awc-hero-grid">
+                  <div class="col-lg-6 order-2 order-lg-1 d-flex align-items-center">
+                    <div class="container px-4 px-lg-5 awc-hero-content">
+                      <span class="awc-kicker">03 / Connected Titanium Instruments</span>
+                      <h2 class="awc-hero-title">Smart Precision In Monochrome.</h2>
+                      <p class="awc-hero-lead">
+                        Brushed titanium smart watches featuring sapphire OLED displays, biometric
+                        heart-rate telemetry, and multi-day autonomy tailored for daily life.
+                      </p>
+                      <div class="d-flex flex-wrap gap-3 awc-hero-actions">
+                        <a href="products.html?category=smart" class="btn-awc-light"
+                          >Shop Smart Watches</a
+                        >
+                        <a href="store-locator.html" class="btn-awc-light-outline"
+                          >Visit Boutiques</a
+                        >
+                      </div>
+                    </div>
+                  </div>
+                  <div class="col-lg-6 order-1 order-lg-2">
+                    <div class="awc-hero-media">
+                      <img
+                        src="assets/images/watches/smart-amoled-square.jpg"
+                        alt="Brushed charcoal titanium smartwatch with monochrome OLED display"
+                        data-fallback-label="Monochrome Smart Watch"
+                      />
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Editorial Numbered Slide Bar (Replaces Arrow Controls) -->
+          <div class="awc-hero-nav-bar">
+            <div class="container">
+              <div class="carousel-indicators awc-carousel-indicators">
+                <button
+                  type="button"
+                  data-bs-target="#awcHeroCarousel"
+                  data-bs-slide-to="0"
+                  class="active"
+                  aria-current="true"
+                  aria-label="Slide 1: Luxury Timepieces"
+                >
+                  <span class="awc-slide-num">01</span>
+                  <span class="awc-slide-label">Luxury</span>
+                </button>
+                <button
+                  type="button"
+                  data-bs-target="#awcHeroCarousel"
+                  data-bs-slide-to="1"
+                  aria-label="Slide 2: Vintage Collections"
+                >
+                  <span class="awc-slide-num">02</span>
+                  <span class="awc-slide-label">Vintage</span>
+                </button>
+                <button
+                  type="button"
+                  data-bs-target="#awcHeroCarousel"
+                  data-bs-slide-to="2"
+                  aria-label="Slide 3: Smart Watches"
+                >
+                  <span class="awc-slide-num">03</span>
+                  <span class="awc-slide-label">Smart</span>
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 2. Featured Watches -->
+      <section class="awc-section">
+        <div class="container">
+          <div
+            class="d-flex flex-column flex-md-row justify-content-between align-items-md-end gap-3 mb-5 awc-fade-in"
+          >
+            <div>
+              <span class="awc-kicker">Curated Selection</span>
+              <h2 class="awc-section-heading mb-0">Featured Timepieces</h2>
+            </div>
+            <a href="products.html" class="btn-awc-outline">View Complete Catalog</a>
+          </div>
+          <div id="featuredWatchesGrid" class="row g-4">
+            <!-- Populated dynamically from assets/data/products.json -->
+          </div>
+        </div>
+      </section>
+
+      <!-- 3. Product Categories -->
+      <section class="awc-section awc-section-surface">
+        <div class="container">
+          <div class="row mb-5 awc-fade-in">
+            <div class="col-lg-7">
+              <span class="awc-kicker">Collections</span>
+              <h2 class="awc-section-heading">Three Pillars of Horology</h2>
+              <p class="awc-section-copy mb-0">
+                Explore Rolex, Citizen Eco-Drive, Bulova, Michael Kors, and our house Alberto
+                Collection across three distinct watchmaking categories.
+              </p>
+            </div>
+          </div>
+          <div id="homeCategoriesGrid" class="row g-4">
+            <!-- Populated dynamically from assets/data/categories.json -->
+          </div>
+        </div>
+      </section>
+
+      <!-- 4. Watch Technology Introduction -->
+      <section class="awc-section bg-dark-awc">
+        <div class="container">
+          <div class="row g-5 align-items-center">
+            <div class="col-lg-6 awc-fade-in">
+              <div class="border border-secondary overflow-hidden">
+                <img
+                  src="assets/images/banners/movement-macro.jpg"
+                  alt="Macro view of an exposed Swiss automatic mechanical watch movement"
+                  class="w-100"
+                  style="aspect-ratio: 16 / 10; object-fit: cover"
+                  data-fallback-label="Automatic Calibre Movement"
+                />
+              </div>
+            </div>
+            <div class="col-lg-6 awc-fade-in">
+              <span class="awc-kicker">Horological Engineering</span>
+              <h2 class="awc-section-heading text-white">Precision Across Every Calibre</h2>
+              <p class="awc-section-copy mb-4">
+                Every wristwatch in our collection is defined by what beats beneath its dial. From
+                self-winding mechanical rotors and temperature-compensated quartz oscillators to
+                light-powered Citizen Eco-Drive cells and sapphire smart architectures.
+              </p>
+              <div class="row g-3 mb-4 small border-top border-secondary pt-3">
+                <div class="col-sm-6">
+                  <strong class="d-block text-white">Automatic Movement</strong>
+                  <span class="text-white-50">Kinetic self-winding mechanical calibres</span>
+                </div>
+                <div class="col-sm-6">
+                  <strong class="d-block text-white">Citizen Eco-Drive</strong>
+                  <span class="text-white-50">Ambient light-powered battery-free cells</span>
+                </div>
+                <div class="col-sm-6">
+                  <strong class="d-block text-white">Quartz Precision</strong>
+                  <span class="text-white-50">High-frequency crystal timing accuracy</span>
+                </div>
+                <div class="col-sm-6">
+                  <strong class="d-block text-white">Smart Watch Tech</strong>
+                  <span class="text-white-50">Monochrome titanium connected optics</span>
+                </div>
+              </div>
+              <a href="technology.html" class="btn-awc-light">Read Technology Guide</a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 5. Brand Story & Full-Service Atelier -->
+      <section class="awc-section">
+        <div class="container">
+          <div class="row g-5 align-items-center">
+            <div class="col-lg-6 awc-fade-in">
+              <span class="awc-kicker">About Alberto Watch Company</span>
+              <h2 class="awc-section-heading">Retail, Restoration &amp; Appraisal Under One Roof</h2>
+              <p class="awc-section-copy mb-3">
+                Alberto Watch Company operates as a dedicated full-service watch house—offering
+                curated luxury timepieces, vintage collector editions, and contemporary smart
+                watches alongside certified mechanical repair and written valuation appraisals.
+              </p>
+              <p class="awc-section-copy mb-4">
+                Whether acquiring a landmark timepiece or entrusting an heirloom movement to our
+                watchmakers, every client receives unhurried, first-class consultation.
+              </p>
+              <div class="d-flex flex-wrap gap-3">
+                <a href="about.html" class="btn-awc-primary">Our Company</a>
+                <a href="support.html" class="btn-awc-outline">Repair &amp; Appraisal</a>
+              </div>
+            </div>
+            <div class="col-lg-6 awc-fade-in">
+              <div class="border overflow-hidden">
+                <img
+                  src="assets/images/gallery/watchmaker-atelier.jpg"
+                  alt="Master watchmaker inspecting a mechanical movement with a loupe"
+                  class="w-100"
+                  style="aspect-ratio: 4 / 3; object-fit: cover"
+                  data-fallback-label="Watchmaker Atelier"
+                />
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 6. Premium Image Gallery Preview -->
+      <section class="awc-section awc-section-surface">
+        <div class="container">
+          <div
+            class="d-flex flex-column flex-md-row justify-content-between align-items-md-end gap-3 mb-5 awc-fade-in"
+          >
+            <div>
+              <span class="awc-kicker">Editorial Lookbook</span>
+              <h2 class="awc-section-heading mb-0">Gallery Preview</h2>
+            </div>
+            <a href="gallery.html" class="btn-awc-outline">Open Full Gallery</a>
+          </div>
+          <div class="row g-3">
+            <div class="col-6 col-md-3">
+              <a href="gallery.html" class="d-block awc-gallery-item">
+                <img
+                  src="assets/images/watches/rolex-submariner.jpg"
+                  alt="Submariner Oystersteel Noir"
+                  loading="lazy"
+                  data-fallback-label="Submariner Noir"
+                />
+              </a>
+            </div>
+            <div class="col-6 col-md-3">
+              <a href="gallery.html" class="d-block awc-gallery-item">
+                <img
+                  src="assets/images/watches/vintage-chronograph.jpg"
+                  alt="1966 Panda Bi-Compax Chronograph"
+                  loading="lazy"
+                  data-fallback-label="Panda Chronograph"
+                />
+              </a>
+            </div>
+            <div class="col-6 col-md-3">
+              <a href="gallery.html" class="d-block awc-gallery-item">
+                <img
+                  src="assets/images/watches/alberto-classic.jpg"
+                  alt="Geneva Ultra-Thin Dress Watch"
+                  loading="lazy"
+                  data-fallback-label="Geneva Classic"
+                />
+              </a>
+            </div>
+            <div class="col-6 col-md-3">
+              <a href="gallery.html" class="d-block awc-gallery-item">
+                <img
+                  src="assets/images/watches/alberto-smart.jpg"
+                  alt="Monolith Titanium Smart Watch"
+                  loading="lazy"
+                  data-fallback-label="Monolith Smart"
+                />
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 7. Customer Service & Newsletter Subscription -->
+      <section class="awc-section">
+        <div class="container">
+          <div class="row g-5">
+            <div class="col-lg-6 awc-fade-in">
+              <span class="awc-kicker">Client Care</span>
+              <h2 class="awc-section-heading">Boutique Support &amp; Assistance</h2>
+              <p class="awc-section-copy mb-4">
+                Visit our sample flagship showrooms for sizing, ultrasonic cleaning, battery and
+                gasket replacements, or written estate appraisals.
+              </p>
+              <div class="d-flex flex-wrap gap-3">
+                <a href="support.html" class="btn-awc-outline">Support &amp; FAQ</a>
+                <a href="store-locator.html" class="btn-awc-outline">Store Locator</a>
+              </div>
+            </div>
+            <div class="col-lg-6 awc-fade-in">
+              <div class="border p-4 p-md-5 bg-white">
+                <span class="awc-kicker">Private Dispatch</span>
+                <h3 class="h3 mb-2">Subscribe to Collection Updates</h3>
+                <p class="small text-secondary mb-4">
+                  Receive announcements on new arrivals, archive vintage releases, and seasonal
+                  servicing clinics. (Demo entries are saved locally in your browser.)
+                </p>
+                <form id="awcNewsletterForm" novalidate>
+                  <div class="row g-2">
+                    <div class="col-sm-8">
+                      <label for="newsletterEmail" class="visually-hidden">Email address</label>
+                      <input
+                        type="email"
+                        id="newsletterEmail"
+                        class="awc-input"
+                        placeholder="Enter your email address"
+                        required
+                      />
+                    </div>
+                    <div class="col-sm-4">
+                      <button type="submit" class="btn-awc-primary w-100 h-100">Subscribe</button>
+                    </div>
+                  </div>
+                  <div id="newsletterFeedback" aria-live="polite"></div>
+                </form>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="awc-footer">
+      <div class="container">
+        <div class="row g-4">
+          <div class="col-lg-4">
+            <div class="font-serif fs-4 text-white mb-3" style="letter-spacing: 0.1em">
+              ALBERTO WATCH COMPANY
+            </div>
+            <p class="small text-white-50 mb-3" style="max-width: 38ch">
+              Full-service luxury, vintage, and smart timepiece retailer offering certified
+              mechanical repair and appraisal services.
+            </p>
+          </div>
+          <div class="col-6 col-lg-2">
+            <div class="awc-footer-heading">Collections</div>
+            <a href="products.html?category=luxury" class="awc-footer-link">Luxury Watches</a>
+            <a href="products.html?category=vintage" class="awc-footer-link">Vintage Watches</a>
+            <a href="products.html?category=smart" class="awc-footer-link">Smart Watches</a>
+            <a href="products.html#price-list" class="awc-footer-link">Price List (PKR)</a>
+          </div>
+          <div class="col-6 col-lg-3">
+            <div class="awc-footer-heading">Services &amp; Maison</div>
+            <a href="technology.html" class="awc-footer-link">Watch Technology</a>
+            <a href="support.html" class="awc-footer-link">Repair &amp; Appraisal</a>
+            <a href="gallery.html" class="awc-footer-link">Gallery</a>
+            <a href="about.html" class="awc-footer-link">About Us</a>
+          </div>
+          <div class="col-lg-3">
+            <div class="awc-footer-heading">Boutiques &amp; Directory</div>
+            <a href="store-locator.html" class="awc-footer-link">Store Locator</a>
+            <a href="contact.html" class="awc-footer-link">Contact Us</a>
+            <a href="sitemap.html" class="awc-footer-link">Sitemap</a>
+            <div class="small text-white-50 mt-2">concierge@albertowatch.example (Sample)</div>
+          </div>
+        </div>
+        <div class="awc-footer-bottom d-flex flex-column flex-md-row justify-content-between gap-2">
+          <span>&copy; 2026 Alberto Watch Company. All rights reserved.</span>
+          <span>Aptech eProject Demonstration · Monochrome Luxury Edition</span>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Shared Product Detail Modal -->
+    <div
+      class="modal fade"
+      id="productDetailModal"
+      tabindex="-1"
+      aria-labelledby="modalProductName"
+      aria-hidden="true"
+    >
+      <div class="modal-dialog modal-lg modal-dialog-centered modal-dialog-scrollable">
+        <div class="modal-content awc-modal-content">
+          <div class="modal-header border-bottom px-4 py-3">
+            <div>
+              <div
+                id="modalProductBrand"
+                class="small text-uppercase text-secondary"
+                style="letter-spacing: 0.1em"
+              ></div>
+              <h2 id="modalProductName" class="modal-title h3 mb-0"></h2>
+            </div>
+            <button
+              type="button"
+              class="btn-close"
+              data-bs-dismiss="modal"
+              aria-label="Close"
+            ></button>
+          </div>
+          <div class="modal-body p-4">
+            <div class="row g-4">
+              <div class="col-md-5">
+                <div class="border bg-light">
+                  <img
+                    id="modalProductImage"
+                    src="assets/images/watches/rolex-submariner.jpg"
+                    alt="Selected Timepiece"
+                    class="w-100"
+                    style="aspect-ratio: 4 / 3; object-fit: cover"
+                  />
+                </div>
+                <div class="mt-3 pt-3 border-top">
+                  <div class="small text-uppercase text-secondary" style="letter-spacing: 0.08em">
+                    Sample Retail Price
+                  </div>
+                  <div id="modalProductPrice" class="fs-4 fw-semibold tabular-nums mt-1"></div>
+                  <div id="modalProductMovement" class="small text-secondary mt-1"></div>
+                </div>
+              </div>
+              <div class="col-md-7">
+                <p id="modalProductDescription" class="text-secondary mb-4"></p>
+                <h3 class="h6 text-uppercase mb-2" style="letter-spacing: 0.1em">
+                  Technical Specifications
+                </h3>
+                <div id="modalProductSpecs"></div>
+              </div>
+            </div>
+          </div>
+          <div class="modal-footer border-top px-4 py-3 justify-content-between">
+            <a id="modalEnquireLink" href="contact.html" class="btn-awc-primary"
+              >Enquire About Timepiece</a
+            >
+            <button type="button" class="btn-awc-outline" data-bs-dismiss="modal">Close</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Live Bottom Scrolling Ticker (Date, Time & Geolocation) -->
+    <div class="awc-ticker-bar" aria-label="Live date, time, and location ticker">
+      <div id="awcTickerTrack" class="awc-ticker-track"></div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="assets/js/main.js"></script>
+    <script src="assets/js/products.js"></script>
+  </body>
+</html>

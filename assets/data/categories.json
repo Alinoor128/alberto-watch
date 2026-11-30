@@ -1,0 +1,29 @@
+{
+  "note": "Editable category definitions for Alberto Watch Company catalog.",
+  "categories": [
+    {
+      "id": "luxury",
+      "name": "Luxury Watches",
+      "shortName": "Luxury",
+      "description": "Precision Swiss mechanical and high-craft chronographs crafted in Oystersteel, precious metals, and sapphire crystal.",
+      "image": "assets/images/watches/rolex-submariner.jpg",
+      "productCountLabel": "Architectural Haute Horlogerie"
+    },
+    {
+      "id": "vintage",
+      "name": "Vintage Watches",
+      "shortName": "Vintage",
+      "description": "Timeless mid-century silhouettes, Roman numeral ivory dials, and curated collector pieces inspired by classic horology.",
+      "image": "assets/images/watches/vintage-tank.jpg",
+      "productCountLabel": "Curated Heritage & Collector Pieces"
+    },
+    {
+      "id": "smart",
+      "name": "Smart Watches",
+      "shortName": "Smart",
+      "description": "Monochrome titanium connected instruments pairing AMOLED telemetry displays with sapphire glass and multi-day autonomy.",
+      "image": "assets/images/watches/smart-amoled-square.jpg",
+      "productCountLabel": "Connected Titanium Instruments"
+    }
+  ]
+}

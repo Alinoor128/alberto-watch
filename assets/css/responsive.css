@@ -1,0 +1,236 @@
+/* ==========================================================================
+   ALBERTO WATCH COMPANY — RESPONSIVE BREAKPOINTS (BOOTSTRAP 5 ALIGNED)
+   Covers Desktop (1440px+), Laptop (1200px-1399px), Tablet (768px-1199px),
+   Android & iPhone Viewports (<768px down to 320px)
+   ========================================================================== */
+
+@media (max-width: 1399.98px) {
+  .awc-brand {
+    font-size: 1.02rem;
+    letter-spacing: 0.08em;
+    gap: 0.5rem;
+  }
+
+  .awc-brand-mark {
+    width: 24px;
+    height: 24px;
+  }
+
+  .awc-nav-link {
+    font-size: 0.71rem;
+    letter-spacing: 0.06em;
+    padding: 0.45rem 0.48rem !important;
+  }
+
+  .awc-nav-link::after {
+    left: 0.48rem;
+    right: 0.48rem;
+  }
+
+  .awc-visitor-counter {
+    font-size: 0.68rem;
+    padding: 0.34rem 0.6rem;
+  }
+}
+
+@media (max-width: 1199.98px) {
+  .awc-navbar .navbar-collapse {
+    padding: 1.15rem 0 0.5rem;
+    border-top: 1px solid var(--awc-border);
+    margin-top: 0.8rem;
+  }
+
+  .awc-nav-list {
+    gap: 0.15rem;
+  }
+
+  .awc-nav-link {
+    padding: 0.72rem 0.75rem !important;
+    font-size: 0.82rem;
+    min-height: 44px;
+    display: flex;
+    align-items: center;
+  }
+
+  .awc-nav-link::after {
+    left: 0.75rem;
+    right: 0.75rem;
+    bottom: 0.35rem;
+  }
+
+  .awc-dropdown-menu {
+    border: 0;
+    border-left: 1px solid var(--awc-charcoal);
+    box-shadow: none;
+    margin: 0.25rem 0 0.5rem 0.75rem;
+  }
+
+  .awc-hero-content {
+    padding: 3.5rem 0 5.5rem;
+  }
+
+  .awc-section {
+    padding: 4.25rem 0;
+  }
+}
+
+@media (max-width: 991.98px) {
+  .awc-hero-grid {
+    min-height: auto;
+  }
+
+  .awc-hero-media {
+    min-height: 0;
+    aspect-ratio: 16 / 9;
+    max-height: 420px;
+  }
+
+  .awc-hero-media::after {
+    background: linear-gradient(to top, rgba(0, 0, 0, 0.75) 0%, rgba(0, 0, 0, 0) 45%);
+  }
+
+  .awc-hero-content {
+    padding: 2.5rem 0 5.25rem;
+  }
+
+  .awc-hero-nav-bar {
+    background: rgba(0, 0, 0, 0.92);
+    border-top: 1px solid rgba(255, 255, 255, 0.12);
+    padding: 0.9rem 0;
+  }
+
+  .awc-carousel-indicators {
+    justify-content: space-between;
+    gap: 1rem;
+  }
+}
+
+@media (max-width: 767.98px) {
+  :root {
+    --awc-ticker-height: 32px;
+  }
+
+  .awc-navbar {
+    padding-top: 0.7rem;
+    padding-bottom: 0.7rem;
+  }
+
+  .awc-brand {
+    font-size: 0.92rem;
+    letter-spacing: 0.06em;
+  }
+
+  .awc-brand-mark {
+    width: 22px;
+    height: 22px;
+  }
+
+  .awc-visitor-counter {
+    font-size: 0.66rem;
+    padding: 0.3rem 0.52rem;
+    gap: 0.35rem;
+  }
+
+  .awc-hero-media {
+    aspect-ratio: 16 / 10;
+    max-height: 300px;
+  }
+
+  .awc-hero-content {
+    padding: 2rem 0 4.75rem;
+  }
+
+  .awc-hero-title {
+    font-size: clamp(2rem, 8vw, 2.75rem);
+    margin-bottom: 1rem;
+  }
+
+  .awc-hero-lead {
+    font-size: 0.95rem;
+    margin-bottom: 1.65rem;
+  }
+
+  .awc-section {
+    padding: 3.1rem 0;
+  }
+
+  .awc-section-sm {
+    padding: 2.25rem 0;
+  }
+
+  .awc-page-banner,
+  .awc-page-banner-dark {
+    padding: 2.75rem 0 2.35rem;
+  }
+
+  .awc-product-footer {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .awc-product-footer .btn-awc-outline {
+    width: 100%;
+  }
+
+  .awc-filter-btn {
+    flex: 1 1 calc(50% - 0.5rem);
+    text-align: center;
+    padding: 0.62rem 0.75rem;
+    font-size: 0.72rem;
+  }
+
+  .awc-lightbox {
+    padding: 1rem;
+  }
+
+  .awc-lightbox-btn {
+    padding: 0.52rem 0.78rem;
+    font-size: 0.72rem;
+  }
+
+  .awc-footer {
+    padding: 3.25rem 0 2.75rem;
+  }
+}
+
+@media (max-width: 575.98px) {
+  .awc-hero-actions .btn-awc-light,
+  .awc-hero-actions .btn-awc-light-outline {
+    width: 100%;
+    padding: 0.82rem 1.25rem;
+  }
+
+  .awc-carousel-indicators {
+    gap: 0.65rem;
+  }
+
+  .awc-carousel-indicators [data-bs-target] {
+    font-size: 0.68rem;
+    letter-spacing: 0.08em;
+    flex: 1;
+    justify-content: center;
+  }
+}
+
+@media (max-width: 419.98px) {
+  .awc-brand {
+    font-size: 0.8rem;
+    letter-spacing: 0.04em;
+    gap: 0.35rem;
+  }
+
+  .awc-brand-mark {
+    width: 19px;
+    height: 19px;
+  }
+
+  .awc-visitor-counter {
+    font-size: 0.62rem;
+    padding: 0.25rem 0.42rem;
+    gap: 0.28rem;
+  }
+
+  .navbar-toggler {
+    padding: 0.3rem 0.45rem;
+  }
+}

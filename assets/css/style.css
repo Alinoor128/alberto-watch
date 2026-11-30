@@ -1,0 +1,1181 @@
+/* ==========================================================================
+   ALBERTO WATCH COMPANY — PRIMARY LUXURY MONOCHROME STYLESHEET
+   Strict Black, Charcoal Grey & Pure White Editorial Design System
+   ========================================================================== */
+
+:root {
+  --awc-white: #ffffff;
+  --awc-surface: #f5f5f5;
+  --awc-surface-alt: #ebebeb;
+  --awc-black: #111111;
+  --awc-pure-black: #000000;
+  --awc-charcoal: #262626;
+  --awc-grey-dark: #3a3a3a;
+  --awc-muted: #595959;
+  --awc-subtle: #767676;
+  --awc-border: #dfdfdf;
+  --awc-border-dark: #2e2e2e;
+  --awc-font-serif: "Cormorant Garamond", Georgia, "Times New Roman", serif;
+  --awc-font-sans: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --awc-font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+  --awc-ease: cubic-bezier(0.16, 1, 0.3, 1);
+  --awc-transition: 280ms cubic-bezier(0.16, 1, 0.3, 1);
+  --awc-ticker-height: 36px;
+
+  /* Override Bootstrap 5 default blue theme tokens */
+  --bs-primary: #262626;
+  --bs-primary-rgb: 38, 38, 38;
+  --bs-link-color: #262626;
+  --bs-link-hover-color: #111111;
+  --bs-focus-ring-color: rgba(38, 38, 38, 0.25);
+}
+
+/* Base Reset & Typography */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  font-size: 16px;
+}
+
+body {
+  margin: 0;
+  padding-bottom: var(--awc-ticker-height);
+  background-color: var(--awc-white);
+  color: var(--awc-black);
+  font-family: var(--awc-font-sans);
+  font-size: 0.96875rem;
+  line-height: 1.65;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  overflow-x: hidden;
+}
+
+h1, h2, h3, h4, h5, h6,
+.font-serif {
+  font-family: var(--awc-font-serif);
+  font-weight: 500;
+  letter-spacing: -0.015em;
+  line-height: 1.12;
+  text-wrap: balance;
+  color: inherit;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.font-mono-spec {
+  font-family: var(--awc-font-mono);
+  font-variant-numeric: tabular-nums;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+  transition: color 200ms var(--awc-ease), opacity 200ms var(--awc-ease);
+}
+
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible {
+  outline: 2px solid var(--awc-black);
+  outline-offset: 2px;
+}
+
+.bg-dark-awc a:focus-visible,
+.bg-dark-awc button:focus-visible {
+  outline-color: var(--awc-white);
+}
+
+img {
+  display: block;
+  max-width: 100%;
+}
+
+/* ==========================================================================
+   UNIFORM MONOCHROME BUTTON SYSTEM (CHARCOAL GREY #262626 & PURE WHITE #FFFFFF)
+   ========================================================================== */
+.btn-awc-primary,
+.btn-awc-outline,
+.btn-awc-light,
+.btn-awc-light-outline,
+.btn-awc-grey {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.55rem;
+  padding: 0.88rem 1.95rem;
+  font-family: var(--awc-font-sans);
+  font-size: 0.76rem;
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  border-radius: 0;
+  white-space: nowrap;
+  cursor: pointer;
+  overflow: hidden;
+  z-index: 1;
+  transition:
+    background-color var(--awc-transition),
+    color var(--awc-transition),
+    border-color var(--awc-transition),
+    transform var(--awc-transition),
+    box-shadow var(--awc-transition);
+}
+
+.btn-awc-primary::before,
+.btn-awc-outline::before,
+.btn-awc-light::before,
+.btn-awc-light-outline::before,
+.btn-awc-grey::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  transform: scaleX(0);
+  transform-origin: left center;
+  transition: transform 300ms var(--awc-ease);
+}
+
+.btn-awc-primary:hover::before,
+.btn-awc-primary:focus-visible::before,
+.btn-awc-outline:hover::before,
+.btn-awc-outline:focus-visible::before,
+.btn-awc-light:hover::before,
+.btn-awc-light:focus-visible::before,
+.btn-awc-light-outline:hover::before,
+.btn-awc-light-outline:focus-visible::before,
+.btn-awc-grey:hover::before,
+.btn-awc-grey:focus-visible::before {
+  transform: scaleX(1);
+}
+
+.btn-awc-primary:active,
+.btn-awc-outline:active,
+.btn-awc-light:active,
+.btn-awc-light-outline:active,
+.btn-awc-grey:active {
+  transform: translateY(0);
+}
+
+/* Charcoal Grey -> Pure White Sweep */
+.btn-awc-primary {
+  background-color: var(--awc-charcoal);
+  color: var(--awc-white);
+  border: 1px solid var(--awc-charcoal);
+}
+
+.btn-awc-primary::before {
+  background-color: var(--awc-white);
+}
+
+.btn-awc-primary:hover,
+.btn-awc-primary:focus-visible {
+  color: var(--awc-charcoal);
+  border-color: var(--awc-charcoal);
+  transform: translateY(-2px);
+  box-shadow: 0 10px 24px rgba(38, 38, 38, 0.14);
+}
+
+/* Pure White Outline -> Charcoal Grey Sweep */
+.btn-awc-outline {
+  background-color: var(--awc-white);
+  color: var(--awc-charcoal);
+  border: 1px solid var(--awc-charcoal);
+}
+
+.btn-awc-outline::before {
+  background-color: var(--awc-charcoal);
+}
+
+.btn-awc-outline:hover,
+.btn-awc-outline:focus-visible {
+  color: var(--awc-white);
+  border-color: var(--awc-charcoal);
+  transform: translateY(-2px);
+  box-shadow: 0 10px 24px rgba(38, 38, 38, 0.14);
+}
+
+/* Charcoal Grey Solid -> Deep Black Sweep */
+.btn-awc-grey {
+  background-color: var(--awc-charcoal);
+  color: var(--awc-white);
+  border: 1px solid var(--awc-charcoal);
+}
+
+.btn-awc-grey::before {
+  background-color: var(--awc-white);
+}
+
+.btn-awc-grey:hover,
+.btn-awc-grey:focus-visible {
+  color: var(--awc-charcoal);
+  border-color: var(--awc-charcoal);
+  transform: translateY(-2px);
+}
+
+/* Pure White Button (on Dark Sections) -> Charcoal Grey Sweep */
+.btn-awc-light {
+  background-color: var(--awc-white);
+  color: var(--awc-charcoal);
+  border: 1px solid var(--awc-white);
+}
+
+.btn-awc-light::before {
+  background-color: var(--awc-charcoal);
+}
+
+.btn-awc-light:hover,
+.btn-awc-light:focus-visible {
+  color: var(--awc-white);
+  border-color: var(--awc-white);
+  transform: translateY(-2px);
+  box-shadow: 0 10px 28px rgba(0, 0, 0, 0.35);
+}
+
+/* Charcoal/Dark Transparent Outline (on Dark Sections) -> Pure White Sweep */
+.btn-awc-light-outline {
+  background-color: rgba(38, 38, 38, 0.72);
+  color: var(--awc-white);
+  border: 1px solid rgba(255, 255, 255, 0.65);
+}
+
+.btn-awc-light-outline::before {
+  background-color: var(--awc-white);
+}
+
+.btn-awc-light-outline:hover,
+.btn-awc-light-outline:focus-visible {
+  color: var(--awc-charcoal);
+  border-color: var(--awc-white);
+  transform: translateY(-2px);
+}
+
+/* ==========================================================================
+   STICKY NAVIGATION BAR & VISITOR COUNTER (SRS MANDATORY)
+   ========================================================================== */
+.awc-header {
+  position: sticky;
+  top: 0;
+  z-index: 1030;
+  background-color: rgba(255, 255, 255, 0.96);
+  border-bottom: 1px solid var(--awc-border);
+  backdrop-filter: blur(10px);
+}
+
+.awc-navbar {
+  padding-top: 0.9rem;
+  padding-bottom: 0.9rem;
+}
+
+.awc-brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.65rem;
+  font-family: var(--awc-font-serif);
+  font-size: 1.25rem;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--awc-black);
+  white-space: nowrap;
+  flex-shrink: 0;
+  transition: opacity 200ms var(--awc-ease);
+}
+
+.awc-brand:hover {
+  opacity: 0.78;
+}
+
+.awc-brand-mark {
+  width: 28px;
+  height: 28px;
+  flex-shrink: 0;
+  transition: transform 300ms var(--awc-ease);
+}
+
+.awc-brand:hover .awc-brand-mark {
+  transform: rotate(12deg);
+}
+
+.awc-nav-list {
+  gap: 0.35rem;
+}
+
+.awc-nav-link {
+  position: relative;
+  font-family: var(--awc-font-sans);
+  font-size: 0.76rem;
+  font-weight: 500;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--awc-charcoal);
+  background-color: transparent;
+  padding: 0.52rem 0.78rem !important;
+  white-space: nowrap;
+  flex-shrink: 0;
+  transition:
+    color var(--awc-transition),
+    background-color var(--awc-transition),
+    transform var(--awc-transition);
+}
+
+.awc-nav-link::after {
+  content: "";
+  position: absolute;
+  left: 0.78rem;
+  right: 0.78rem;
+  bottom: 0.22rem;
+  height: 1.5px;
+  background-color: var(--awc-white);
+  transform: scaleX(0);
+  transform-origin: left center;
+  transition: transform 260ms var(--awc-ease), background-color 260ms var(--awc-ease);
+}
+
+.awc-nav-link:hover,
+.awc-nav-link:focus,
+.awc-nav-link:focus-visible,
+.awc-nav-link.show,
+.awc-nav-link.active {
+  color: var(--awc-white) !important;
+  background-color: var(--awc-charcoal) !important;
+}
+
+.awc-nav-link:hover::after,
+.awc-nav-link:focus-visible::after,
+.awc-nav-link.show::after,
+.awc-nav-link.active::after {
+  transform: scaleX(1);
+}
+
+.awc-dropdown-menu {
+  border-radius: 0;
+  border: 1px solid var(--awc-charcoal);
+  background-color: var(--awc-white);
+  padding: 0.4rem 0;
+  box-shadow: 0 16px 36px rgba(38, 38, 38, 0.14);
+  min-width: 220px;
+}
+
+.awc-dropdown-item {
+  font-size: 0.8125rem;
+  font-weight: 500;
+  letter-spacing: 0.05em;
+  color: var(--awc-charcoal);
+  background-color: var(--awc-white);
+  padding: 0.62rem 1.25rem;
+  transition:
+    background-color var(--awc-transition),
+    color var(--awc-transition),
+    padding-left var(--awc-transition);
+}
+
+.awc-dropdown-item:hover,
+.awc-dropdown-item:focus,
+.awc-dropdown-item:active,
+.awc-dropdown-item.active {
+  background-color: var(--awc-charcoal) !important;
+  color: var(--awc-white) !important;
+  padding-left: 1.5rem;
+}
+
+/* Visitor Counter at Top-Right Beside Logo/Nav */
+.awc-visitor-counter {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  padding: 0.38rem 0.75rem;
+  border: 1px solid var(--awc-border);
+  background-color: var(--awc-surface);
+  font-size: 0.72rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--awc-muted);
+  white-space: nowrap;
+  flex-shrink: 0;
+  transition:
+    border-color var(--awc-transition),
+    background-color var(--awc-transition),
+    color var(--awc-transition);
+}
+
+.awc-visitor-counter:hover {
+  border-color: var(--awc-charcoal);
+  background-color: var(--awc-charcoal);
+  color: var(--awc-white);
+}
+
+.awc-visitor-counter:hover .awc-visitor-count-value {
+  color: var(--awc-white);
+}
+
+.awc-visitor-count-value {
+  font-family: var(--awc-font-mono);
+  font-weight: 600;
+  color: var(--awc-black);
+  font-variant-numeric: tabular-nums;
+  transition: color var(--awc-transition);
+}
+
+.navbar-toggler {
+  border: 1px solid var(--awc-charcoal);
+  background-color: var(--awc-white);
+  border-radius: 0;
+  padding: 0.4rem 0.6rem;
+  transition: background-color var(--awc-transition), border-color var(--awc-transition);
+}
+
+.navbar-toggler:hover {
+  background-color: var(--awc-charcoal);
+}
+
+.navbar-toggler:hover .navbar-toggler-icon {
+  filter: invert(1);
+}
+
+.navbar-toggler:focus {
+  box-shadow: none;
+}
+
+/* ==========================================================================
+   HERO SLIDER & EDITORIAL PAGE HEADERS
+   ========================================================================== */
+.awc-hero {
+  background-color: var(--awc-pure-black);
+  color: var(--awc-white);
+  position: relative;
+  overflow: hidden;
+  border-bottom: 1px solid var(--awc-border-dark);
+}
+
+.awc-hero-grid {
+  min-height: clamp(540px, 78vh, 740px);
+}
+
+.awc-hero-content {
+  padding: 4.5rem 0 6.5rem;
+}
+
+.awc-kicker {
+  font-size: 0.74rem;
+  font-weight: 600;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--awc-subtle);
+  margin-bottom: 1rem;
+  display: block;
+}
+
+.bg-dark-awc .awc-kicker {
+  color: #b5b5b5;
+}
+
+.awc-hero-title {
+  font-family: var(--awc-font-serif);
+  font-size: clamp(2.5rem, 4.8vw, 4.4rem);
+  font-weight: 500;
+  line-height: 1.04;
+  letter-spacing: -0.02em;
+  color: var(--awc-white);
+  margin-bottom: 1.35rem;
+}
+
+.awc-hero-lead {
+  font-size: 1.02rem;
+  line-height: 1.72;
+  color: #d6d6d6;
+  max-width: 50ch;
+  margin-bottom: 2.15rem;
+}
+
+.awc-hero-media {
+  position: relative;
+  min-height: 460px;
+  height: 100%;
+  background-color: #080808;
+  overflow: hidden;
+}
+
+.awc-hero-media::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(90deg, rgba(0, 0, 0, 0.38) 0%, rgba(0, 0, 0, 0) 32%);
+  pointer-events: none;
+}
+
+.awc-hero-media img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  transform: scale(1.04);
+  transition: transform 6000ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.carousel-item.active .awc-hero-media img {
+  transform: scale(1);
+}
+
+/* Editorial Numbered Slide Bar (Replaces Arrow Buttons) */
+.awc-hero-nav-bar {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  z-index: 5;
+  background: linear-gradient(to top, rgba(0, 0, 0, 0.88), rgba(0, 0, 0, 0.45) 70%, transparent);
+  padding: 1.35rem 0 1.25rem;
+}
+
+.awc-carousel-indicators {
+  position: static;
+  margin: 0;
+  justify-content: flex-start;
+  gap: 2rem;
+}
+
+.awc-carousel-indicators [data-bs-target] {
+  position: relative;
+  width: auto;
+  height: auto;
+  text-indent: 0;
+  margin: 0;
+  padding: 0 0 0.6rem 0;
+  background-color: transparent;
+  border: 0;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.22);
+  color: rgba(255, 255, 255, 0.56);
+  display: inline-flex;
+  align-items: baseline;
+  gap: 0.55rem;
+  font-family: var(--awc-font-sans);
+  font-size: 0.74rem;
+  font-weight: 500;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  opacity: 1;
+  transition: color var(--awc-transition), border-color var(--awc-transition);
+}
+
+.awc-carousel-indicators [data-bs-target]::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: -1px;
+  height: 2px;
+  background-color: var(--awc-white);
+  transform: scaleX(0);
+  transform-origin: left center;
+  transition: transform 350ms var(--awc-ease);
+}
+
+.awc-carousel-indicators [data-bs-target]:hover {
+  color: var(--awc-white);
+}
+
+.awc-carousel-indicators [data-bs-target].active {
+  color: var(--awc-white);
+}
+
+.awc-carousel-indicators [data-bs-target].active::after {
+  transform: scaleX(1);
+}
+
+.awc-slide-num {
+  font-family: var(--awc-font-mono);
+  font-size: 0.7rem;
+  font-variant-numeric: tabular-nums;
+}
+
+/* Sub-page Editorial Header */
+.awc-page-banner {
+  padding: 4.5rem 0 3.75rem;
+  border-bottom: 1px solid var(--awc-border);
+  background-color: var(--awc-white);
+}
+
+.awc-page-banner-dark {
+  padding: 4.75rem 0 4rem;
+  background-color: var(--awc-black);
+  color: var(--awc-white);
+  border-bottom: 1px solid var(--awc-border-dark);
+}
+
+.awc-page-title {
+  font-family: var(--awc-font-serif);
+  font-size: clamp(2.25rem, 4vw, 3.5rem);
+  font-weight: 500;
+  margin-bottom: 0.85rem;
+}
+
+.awc-page-subtitle {
+  font-size: 1.02rem;
+  color: var(--awc-muted);
+  max-width: 62ch;
+  margin-bottom: 0;
+}
+
+.awc-page-banner-dark .awc-page-subtitle {
+  color: #cccccc;
+}
+
+/* ==========================================================================
+   SECTIONS & EDITORIAL LAYOUTS
+   ========================================================================== */
+.awc-section {
+  padding: 5.25rem 0;
+}
+
+.awc-section-sm {
+  padding: 3.5rem 0;
+}
+
+.awc-section-surface {
+  background-color: var(--awc-surface);
+  border-top: 1px solid var(--awc-border);
+  border-bottom: 1px solid var(--awc-border);
+}
+
+.bg-dark-awc {
+  background-color: var(--awc-black);
+  color: var(--awc-white);
+}
+
+.awc-section-heading {
+  font-family: var(--awc-font-serif);
+  font-size: clamp(1.85rem, 3vw, 2.75rem);
+  font-weight: 500;
+  margin-bottom: 0.75rem;
+}
+
+.awc-section-copy {
+  color: var(--awc-muted);
+  max-width: 60ch;
+}
+
+.bg-dark-awc .awc-section-copy {
+  color: #cccccc;
+}
+
+.awc-hairline-top {
+  border-top: 1px solid var(--awc-border);
+}
+
+.awc-hairline-bottom {
+  border-bottom: 1px solid var(--awc-border);
+}
+
+/* ==========================================================================
+   UNIFORM PRODUCT & CATEGORY CARDS (CHARCOAL GREY & WHITE HOVER SYSTEM)
+   ========================================================================== */
+.awc-product-card,
+.awc-category-card,
+.awc-hover-card {
+  background-color: var(--awc-white);
+  border: 1px solid var(--awc-border);
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  transition:
+    transform var(--awc-transition),
+    border-color var(--awc-transition),
+    background-color var(--awc-transition),
+    box-shadow var(--awc-transition);
+}
+
+.awc-product-card:hover,
+.awc-category-card:hover,
+.awc-hover-card:hover {
+  transform: translateY(-4px);
+  border-color: var(--awc-charcoal) !important;
+  background-color: var(--awc-white);
+  box-shadow: 0 16px 34px rgba(38, 38, 38, 0.11);
+}
+
+.awc-product-thumb,
+.awc-category-img {
+  position: relative;
+  aspect-ratio: 4 / 3;
+  overflow: hidden;
+  background-color: var(--awc-surface);
+  border-bottom: 1px solid var(--awc-border);
+  transition: border-color var(--awc-transition);
+}
+
+.awc-product-card:hover .awc-product-thumb,
+.awc-category-card:hover .awc-category-img {
+  border-bottom-color: var(--awc-charcoal);
+}
+
+.awc-product-thumb::after,
+.awc-category-img::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-color: rgba(38, 38, 38, 0);
+  transition: background-color var(--awc-transition);
+  pointer-events: none;
+}
+
+.awc-product-card:hover .awc-product-thumb::after,
+.awc-category-card:hover .awc-category-img::after {
+  background-color: rgba(38, 38, 38, 0.08);
+}
+
+.awc-product-thumb img,
+.awc-category-img img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 520ms var(--awc-ease), filter 320ms var(--awc-ease);
+}
+
+.awc-product-card:hover .awc-product-thumb img,
+.awc-category-card:hover .awc-category-img img {
+  transform: scale(1.05);
+  filter: contrast(1.04);
+}
+
+.awc-product-body {
+  padding: 1.5rem;
+  display: flex;
+  flex-direction: column;
+  flex-grow: 1;
+}
+
+.awc-product-meta {
+  font-size: 0.74rem;
+  letter-spacing: 0.09em;
+  text-transform: uppercase;
+  color: var(--awc-muted);
+  margin-bottom: 0.5rem;
+}
+
+.awc-product-title {
+  font-family: var(--awc-font-serif);
+  font-size: 1.42rem;
+  font-weight: 500;
+  color: var(--awc-charcoal);
+  margin-bottom: 0.45rem;
+  transition: color var(--awc-transition);
+}
+
+.awc-product-card:hover .awc-product-title {
+  color: var(--awc-pure-black);
+}
+
+.awc-product-movement {
+  font-size: 0.84rem;
+  color: var(--awc-muted);
+  margin-bottom: 1.15rem;
+}
+
+.awc-product-footer {
+  margin-top: auto;
+  padding-top: 1rem;
+  border-top: 1px solid var(--awc-border);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  transition: border-color var(--awc-transition);
+}
+
+.awc-product-card:hover .awc-product-footer {
+  border-top-color: var(--awc-charcoal);
+}
+
+.awc-product-card:hover .awc-product-footer .btn-awc-outline {
+  background-color: var(--awc-charcoal);
+  color: var(--awc-white);
+  border-color: var(--awc-charcoal);
+}
+
+.awc-product-price {
+  font-family: var(--awc-font-sans);
+  font-size: 0.95rem;
+  font-weight: 600;
+  color: var(--awc-charcoal);
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+
+/* ==========================================================================
+   FILTER BAR, INPUTS & TABLES (CHARCOAL GREY & WHITE CONTROLS)
+   ========================================================================== */
+.awc-filter-btn {
+  position: relative;
+  overflow: hidden;
+  z-index: 1;
+  background-color: var(--awc-white);
+  color: var(--awc-charcoal);
+  border: 1px solid var(--awc-border);
+  padding: 0.65rem 1.2rem;
+  font-size: 0.76rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  border-radius: 0;
+  white-space: nowrap;
+  cursor: pointer;
+  transition:
+    background-color var(--awc-transition),
+    color var(--awc-transition),
+    border-color var(--awc-transition),
+    transform var(--awc-transition);
+}
+
+.awc-filter-btn:hover,
+.awc-filter-btn:focus-visible {
+  color: var(--awc-white);
+  border-color: var(--awc-charcoal);
+  background-color: var(--awc-charcoal);
+  transform: translateY(-2px);
+}
+
+.awc-filter-btn.active {
+  background-color: var(--awc-charcoal);
+  color: var(--awc-white);
+  border-color: var(--awc-charcoal);
+}
+
+.awc-input,
+.awc-select,
+.awc-textarea {
+  width: 100%;
+  border-radius: 0;
+  border: 1px solid var(--awc-border);
+  background-color: var(--awc-white);
+  color: var(--awc-black);
+  padding: 0.78rem 1rem;
+  font-family: var(--awc-font-sans);
+  font-size: 0.92rem;
+  transition: border-color 180ms var(--awc-ease), background-color 180ms var(--awc-ease);
+}
+
+.awc-input:hover,
+.awc-select:hover,
+.awc-textarea:hover {
+  border-color: var(--awc-subtle);
+}
+
+.awc-input:focus,
+.awc-select:focus,
+.awc-textarea:focus {
+  border-color: var(--awc-black);
+  box-shadow: none;
+  outline: none;
+}
+
+.awc-input.is-locked-flash {
+  border-color: var(--awc-black);
+  background-color: var(--awc-surface);
+}
+
+.awc-field-hint {
+  font-size: 0.74rem;
+  color: var(--awc-muted);
+  margin-top: 0.35rem;
+}
+
+.awc-field-hint.is-warning {
+  color: var(--awc-black);
+  font-weight: 600;
+}
+
+.awc-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.9rem;
+}
+
+.awc-table th {
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.09em;
+  text-transform: uppercase;
+  color: var(--awc-muted);
+  border-bottom: 1px solid var(--awc-black);
+  padding: 0.9rem 0.75rem;
+  text-align: left;
+  white-space: nowrap;
+}
+
+.awc-table td {
+  padding: 1rem 0.75rem;
+  border-bottom: 1px solid var(--awc-border);
+  vertical-align: middle;
+}
+
+.awc-table tbody tr {
+  transition: background-color 160ms var(--awc-ease);
+}
+
+.awc-table tbody tr:hover {
+  background-color: var(--awc-surface);
+}
+
+/* ==========================================================================
+   MODAL & LIGHTBOX
+   ========================================================================== */
+.awc-modal-content {
+  border-radius: 0;
+  border: 1px solid var(--awc-black);
+  background-color: var(--awc-white);
+}
+
+.awc-modal-spec-row {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 0.65rem 0;
+  border-bottom: 1px solid var(--awc-border);
+  font-size: 0.875rem;
+}
+
+.awc-modal-spec-label {
+  color: var(--awc-muted);
+}
+
+.awc-modal-spec-value {
+  color: var(--awc-black);
+  font-weight: 500;
+  text-align: right;
+}
+
+/* Gallery & Custom Lightbox */
+.awc-gallery-item {
+  position: relative;
+  border: 1px solid var(--awc-border);
+  background-color: var(--awc-surface);
+  overflow: hidden;
+  cursor: pointer;
+  aspect-ratio: 4 / 3;
+  transition: border-color 240ms var(--awc-ease), box-shadow 240ms var(--awc-ease);
+}
+
+.awc-gallery-item:hover {
+  border-color: var(--awc-black);
+  box-shadow: 0 12px 28px rgba(0, 0, 0, 0.12);
+}
+
+.awc-gallery-item img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 520ms var(--awc-ease);
+}
+
+.awc-gallery-item:hover img {
+  transform: scale(1.06);
+}
+
+.awc-gallery-caption {
+  position: absolute;
+  inset: auto 0 0 0;
+  background: linear-gradient(to top, rgba(0, 0, 0, 0.84), rgba(0, 0, 0, 0.38) 65%, transparent);
+  color: var(--awc-white);
+  padding: 2rem 1.25rem 1rem;
+  transition: opacity 220ms var(--awc-ease), transform 220ms var(--awc-ease);
+}
+
+.awc-gallery-item:hover .awc-gallery-caption {
+  transform: translateY(-2px);
+}
+
+.awc-lightbox {
+  position: fixed;
+  inset: 0;
+  z-index: 1080;
+  background-color: rgba(10, 10, 10, 0.95);
+  display: none;
+  align-items: center;
+  justify-content: center;
+  padding: 2rem;
+}
+
+.awc-lightbox.open {
+  display: flex;
+}
+
+.awc-lightbox-dialog {
+  position: relative;
+  max-width: 1020px;
+  width: 100%;
+  color: var(--awc-white);
+}
+
+.awc-lightbox-media {
+  width: 100%;
+  max-height: 74vh;
+  object-fit: contain;
+  background-color: #050505;
+  border: 1px solid #2b2b2b;
+}
+
+.awc-lightbox-btn {
+  background-color: #111111;
+  color: #ffffff;
+  border: 1px solid rgba(255, 255, 255, 0.35);
+  padding: 0.6rem 1.1rem;
+  font-size: 0.78rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  cursor: pointer;
+  transition: background-color 200ms var(--awc-ease), color 200ms var(--awc-ease), transform 180ms var(--awc-ease);
+}
+
+.awc-lightbox-btn:hover {
+  background-color: #ffffff;
+  color: #111111;
+  transform: translateY(-1px);
+}
+
+/* ==========================================================================
+   ACCORDION / FAQ OVERRIDES
+   ========================================================================== */
+.awc-accordion .accordion-item {
+  border: 0;
+  border-bottom: 1px solid var(--awc-border);
+  border-radius: 0;
+  background-color: transparent;
+}
+
+.awc-accordion .accordion-button {
+  background-color: transparent;
+  color: var(--awc-black);
+  font-family: var(--awc-font-serif);
+  font-size: 1.3rem;
+  font-weight: 500;
+  padding: 1.35rem 0;
+  box-shadow: none;
+  border-radius: 0;
+}
+
+.awc-accordion .accordion-button:not(.collapsed) {
+  background-color: transparent;
+  color: var(--awc-black);
+  box-shadow: none;
+}
+
+.awc-accordion .accordion-button::after {
+  filter: grayscale(1) contrast(1.4);
+}
+
+.awc-accordion .accordion-body {
+  padding: 0 0 1.4rem 0;
+  color: var(--awc-muted);
+}
+
+/* ==========================================================================
+   FOOTER & MANDATORY BOTTOM SCROLLING TICKER (SRS 14B)
+   ========================================================================== */
+.awc-footer {
+  background-color: var(--awc-black);
+  color: var(--awc-white);
+  padding: 4.5rem 0 2.5rem;
+  border-top: 1px solid var(--awc-border-dark);
+}
+
+.awc-footer-heading {
+  font-family: var(--awc-font-sans);
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: #a8a8a8;
+  margin-bottom: 1.15rem;
+}
+
+.awc-footer-link {
+  display: block;
+  padding: 0.28rem 0;
+  font-size: 0.9rem;
+  color: #e5e5e5;
+  transition: color 180ms var(--awc-ease), transform 180ms var(--awc-ease);
+}
+
+.awc-footer-link:hover {
+  color: var(--awc-white);
+  transform: translateX(4px);
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+
+.awc-footer-bottom {
+  border-top: 1px solid var(--awc-border-dark);
+  margin-top: 3rem;
+  padding-top: 1.5rem;
+  font-size: 0.82rem;
+  color: #a8a8a8;
+}
+
+/* Live Scrolling Bottom Ticker */
+.awc-ticker-bar {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  height: var(--awc-ticker-height);
+  z-index: 1040;
+  background-color: var(--awc-pure-black);
+  color: var(--awc-white);
+  border-top: 1px solid #2b2b2b;
+  display: flex;
+  align-items: center;
+  overflow: hidden;
+  font-size: 0.76rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  font-variant-numeric: tabular-nums;
+}
+
+.awc-ticker-track {
+  display: inline-flex;
+  align-items: center;
+  white-space: nowrap;
+  will-change: transform;
+  animation: awc-marquee 30s linear infinite;
+}
+
+.awc-ticker-bar:hover .awc-ticker-track {
+  animation-play-state: paused;
+}
+
+.awc-ticker-item {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.75rem;
+  padding-right: 4rem;
+  color: #f0f0f0;
+}
+
+.awc-ticker-sep {
+  color: #767676;
+}
+
+/* Fallback Media Container (Zero-Broken-Image Policy) */
+.awc-img-fallback {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  background-color: var(--awc-surface-alt);
+  color: var(--awc-muted);
+  text-align: center;
+  padding: 1.5rem;
+  height: 100%;
+  width: 100%;
+  font-size: 0.82rem;
+}
