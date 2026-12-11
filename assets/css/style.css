@@ -879,6 +879,10 @@ img {
   outline: none;
 }
 
+.awc-textarea {
+  resize: none;
+}
+
 .awc-input.is-locked-flash {
   border-color: var(--awc-black);
   background-color: var(--awc-surface);
