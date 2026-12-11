@@ -343,7 +343,8 @@ img {
 
 .awc-nav-link:hover,
 .awc-nav-link:focus-visible,
-.awc-nav-link.show {
+.awc-nav-link.show,
+.awc-nav-link.active {
   color: var(--awc-white) !important;
   background-color: var(--awc-charcoal) !important;
 }
