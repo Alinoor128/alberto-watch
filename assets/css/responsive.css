@@ -4,6 +4,12 @@
    Android & iPhone Viewports (<768px down to 320px)
    ========================================================================== */
 
+@media (min-width: 1200px) {
+  .awc-nav-list {
+    transform: translateX(1rem);
+  }
+}
+
 @media (max-width: 1399.98px) {
   .awc-brand {
     font-size: 1.02rem;

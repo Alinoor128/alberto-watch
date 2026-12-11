@@ -342,19 +342,20 @@ img {
 }
 
 .awc-nav-link:hover,
-.awc-nav-link:focus,
 .awc-nav-link:focus-visible,
-.awc-nav-link.show,
-.awc-nav-link.active {
+.awc-nav-link.show {
   color: var(--awc-white) !important;
   background-color: var(--awc-charcoal) !important;
 }
 
 .awc-nav-link:hover::after,
 .awc-nav-link:focus-visible::after,
-.awc-nav-link.show::after,
-.awc-nav-link.active::after {
+.awc-nav-link.show::after {
   transform: scaleX(1);
+}
+
+.awc-nav-link:hover::after {
+  transform: scaleX(0);
 }
 
 .awc-dropdown-menu {
